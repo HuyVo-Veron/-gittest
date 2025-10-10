@@ -1,0 +1,12 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 13:35:49 on Sep 15,2025
+vlog -sv -f compile.f 
+-- Compiling module register
+-- Compiling interface apb_interface
+-- Compiling module cpu_model
+-- Compiling module testbench
+
+Top level modules:
+	testbench
+End time: 13:35:49 on Sep 15,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,51 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 16:10:10 on Sep 10,2025
+vlog -sv "+cover=bcesft" "+acc" -f filelists.f 
+-- Compiling package apb_m_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) ../env/apb_m_pkg.sv(6): Using implicit +incdir+/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: ** while parsing file included at ../env/apb_m_pkg.sv(9)
+** while parsing file included at ../seq/inc_seq.sv(1)
+** at ../seq/base_seq.sv(102): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+-- Compiling package apb_m_pkg
+** Warning: ** while parsing file included at ../env/testbench.sv(3)
+** at ../env/apb_m_pkg.sv(2): (vlog-2275) Existing package 'apb_m_pkg' at line 2 will be overwritten.
+** Warning: ** while parsing file included at ../env/testbench.sv(3)
+** while parsing file included at ../env/apb_m_pkg.sv(9)
+** while parsing file included at ../seq/inc_seq.sv(1)
+** at ../seq/base_seq.sv(102): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+-- Compiling interface apb_if
+-- Compiling module testbench
+-- Importing package apb_m_pkg
+-- Compiling module low_level_detector
+-- Compiling module negedge_detector
+-- Compiling module posedge_detector
+-- Compiling module param_d_ff_en
+-- Compiling module mux16_1
+-- Compiling module mux2_1
+-- Compiling module param_d_ff
+-- Compiling module mux8_1
+-- Compiling module mux4_1
+-- Compiling module and2_1
+-- Compiling module apb_master_fsm
+-- Compiling module apb_master
+-- Compiling module apb_protocol
+-- Compiling module apb_slave_byte_masking
+-- Compiling module apb_slave_ram
+-- Compiling module apb_slave
+-- Compiling module decoder
+-- Compiling module mux_2_to_1
+-- Compiling module wait_state_shift_reg
+
+Top level modules:
+	testbench
+	low_level_detector
+	negedge_detector
+	posedge_detector
+	mux16_1
+	mux2_1
+	mux8_1
+	and2_1
+	apb_protocol
+End time: 16:10:10 on Sep 10,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 3

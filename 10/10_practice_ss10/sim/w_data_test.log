@@ -1,0 +1,12 @@
+# vsim -c -voptargs="+acc" -assertdebug -debugDB -l w_data_test.log testbench -wlf waveform/w_data_test.wlf -do "log -r /*; run -all; quit" "+UVM_TESTNAME=w_data_test" 
+# Start time: 09:46:07 on Sep 11,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Error: (vopt-13130) Failed to find design unit testbench.
+#         Searched libraries:
+#             work
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 09:46:07 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0

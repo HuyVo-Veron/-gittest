@@ -1,0 +1,7 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 17:05:38 on Sep 10,2025
+vlog -sv "+cover=bcesft" "+acc" -f filelists.f 
+** Error: (vlog-7) Failed to open design unit file "../tests/config_spec_pkg.sv" in read mode.
+No such file or directory. (errno = ENOENT)
+End time: 17:05:38 on Sep 10,2025, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0

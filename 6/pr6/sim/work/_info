@@ -1,0 +1,124 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/veron26/gittest/6/pr6/sim
+T_opt
+!s110 1757918165
+VKfnne]@ag:Bf28BaJgEF]1
+04 9 4 work testbench fast 0
+=1-001cc447b718-68c7b3d5-95e3-bb1d
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work -debugdb +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.2_1;73
+Yapb_interface
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1757918149
+!i10b 1
+!s100 6eOImAe]Y63A]U_j<dCZF1
+I<MTHbL;kKBa]gK6oRj`MW1
+S1
+R0
+Z4 w1757918098
+8../tb/apb_interface.sv
+F../tb/apb_interface.sv
+!i122 0
+L0 1 0
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z7 !s108 1757918149.000000
+Z8 !s107 ../tb/testbench.sv|../tb/cpu_model.vp|../tb/apb_interface.sv|../rtl/register.vp|
+Z9 !s90 -sv|-f|compile.f|
+!i113 0
+Z10 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 !s92 -sv +incdir+../tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vcpu_model
+R2
+R3
+!i10b 1
+!s100 3^FkIWHMj<F3364aZ9;PO2
+IY[fDDlTO^>YO3@ja[<X3B2
+!i119 1
+S1
+R0
+R4
+8../tb/cpu_model.vp
+F../tb/cpu_model.vp
+!i122 0
+L0 1 22
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R1
+vregister
+R2
+R3
+!i10b 1
+!s100 Lf:dIg[H6K^lm1;UAK>[90
+IFM7N5Y?jmHcedj>[V]Idh3
+!i119 1
+S1
+R0
+R4
+8../rtl/register.vp
+F../rtl/register.vp
+!i122 0
+L0 1 15
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R1
+vtestbench
+R2
+R3
+!i10b 1
+!s100 R7lV9X;UL2BFBZ]]e2EJ:0
+IzI`4Tl_L<6NQQPP4B]7d?1
+S1
+R0
+R4
+8../tb/testbench.sv
+F../tb/testbench.sv
+!i122 0
+L0 1 74
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R1

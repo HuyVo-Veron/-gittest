@@ -1,0 +1,628 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/veron26/Desktop/SV/APB_Protocol/sim
+T_opt
+!s11d apb_m_pkg /home/veron26/Desktop/SV/APB_Protocol/sim/work 1 apb_if 1 /home/veron26/Desktop/SV/APB_Protocol/sim/work 
+!s110 1757495416
+V13d9GVScV=K0chN2lW09Y0
+04 9 4 work testbench fast 0
+=1-001cc447b718-68c14077-c0746-a206
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work -debugdb +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.2_1;73
+vand2_1
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1757495410
+!i10b 1
+!s100 kZUb4>V3FOS?>0Uo6f[cc1
+Ik_D655aUa71Z200>MJIGm0
+S1
+R0
+Z4 w1757495407
+8../../ip/and2_1.sv
+F../../ip/and2_1.sv
+!i122 0
+L0 1 7
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z7 !s108 1757495410.000000
+Z8 !s107 ../env/apb_m_interface.sv|../tests/initial_test.sv|../tests/addralign_test.sv|../tests/register_hold_test.sv|../tests/wr_rst_rd_test.sv|../tests/paritychk_test.sv|../tests/pslverr_test.sv|../tests/onehot_test.sv|../tests/base_test.sv|../tests/inc_tests.sv|../model/Environment/system_env.sv|../model/Environment/scoreboard.sv|../model/Environment/apb_m_agent.sv|../model/Environment/apb_m_sequencer.sv|../model/Environment/apb_m_driver.sv|../model/Environment/apb_m_monitor.sv|../model/Environment/env_config.sv|../model/Environment/agent_config.sv|../seq/addr_align.sv|../seq/initial_value.sv|../seq/register_hold_seq.sv|../seq/register_enable_coverage_seq.sv|../seq/wr_rst_rd_seq.sv|../seq/paritychk_seq.sv|../seq/pslverr_seq.sv|../seq/onehot_seq.sv|../seq/base_seq.sv|../seq/inc_seq.sv|../seq/transaction.sv|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../env/define.sv|../RTL_Code/wait_state_shift_reg.sv|../RTL_Code/mux_2_to_1.sv|../RTL_Code/decoder.sv|../RTL_Code/apb_slave.sv|../RTL_Code/apb_slave_ram.sv|../RTL_Code/apb_slave_byte_masking.sv|../RTL_Code/apb_protocol.sv|../RTL_Code/apb_master.sv|../RTL_Code/apb_master_fsm.sv|../../ip/and2_1.sv|../../ip/mux4_1.sv|../../ip/mux8_1.sv|../../ip/param_d_ff.sv|../../ip/mux2_1.sv|../../ip/mux16_1.sv|../../ip/param_d_ff_en.sv|../../ip/posedge_detector.sv|../../ip/negedge_detector.sv|../../ip/low_level_detector.sv|../env/testbench.sv|../env/apb_m_pkg.sv|
+Z9 !s90 -sv|+cover=bcesft|+acc|-f|filelists.f|
+!i113 0
+Z10 !s102 +cover=bcesft
+Z11 o-sv +cover=bcesft +acc -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 -sv +cover=bcesft +acc +incdir+../env +incdir+../model/Environment +incdir+../model/Master +incdir+../seq +incdir+../tests +incdir+../../ip -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+Yapb_if
+R2
+R3
+!i10b 1
+!s100 ;WHJafP0XFV_6KPz>ngmh1
+IUjo`>j=?flKD7d`eUSGQX3
+S1
+R0
+Z13 w1757495217
+8../env/apb_m_interface.sv
+F../env/apb_m_interface.sv
+!i122 0
+L0 1 0
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+Xapb_m_pkg
+!s115 apb_if
+R2
+Z14 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+R3
+!i10b 1
+!s100 om[[eTZIm8JG@=7k[]ABS0
+I4A`RkK>ED`P5MiJBj@RbU1
+S1
+R0
+R13
+F../env/apb_m_pkg.sv
+F../env/define.sv
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+F../seq/transaction.sv
+F../seq/inc_seq.sv
+F../seq/base_seq.sv
+F../seq/onehot_seq.sv
+F../seq/pslverr_seq.sv
+F../seq/paritychk_seq.sv
+F../seq/wr_rst_rd_seq.sv
+F../seq/register_enable_coverage_seq.sv
+F../seq/register_hold_seq.sv
+F../seq/initial_value.sv
+F../seq/addr_align.sv
+F../model/Environment/agent_config.sv
+F../model/Environment/env_config.sv
+F../model/Environment/apb_m_monitor.sv
+F../model/Environment/apb_m_driver.sv
+F../model/Environment/apb_m_sequencer.sv
+F../model/Environment/apb_m_agent.sv
+F../model/Environment/scoreboard.sv
+F../model/Environment/system_env.sv
+F../tests/inc_tests.sv
+F../tests/base_test.sv
+F../tests/onehot_test.sv
+F../tests/pslverr_test.sv
+F../tests/paritychk_test.sv
+F../tests/wr_rst_rd_test.sv
+F../tests/register_hold_test.sv
+F../tests/addralign_test.sv
+F../tests/initial_test.sv
+!i122 0
+L0 2 0
+V4A`RkK>ED`P5MiJBj@RbU1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_master
+R2
+R3
+!i10b 1
+!s100 23E9h8WKK1QK:_oBS9T:D2
+I9lC?Y3VVFS_h^CM@ZaSZf1
+S1
+R0
+R13
+8../RTL_Code/apb_master.sv
+F../RTL_Code/apb_master.sv
+!i122 0
+L0 1 307
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_master_fsm
+R2
+R3
+!i10b 1
+!s100 A;ii7]KO?4@5LATJYozi42
+IBoXUSe^?olXOiPh`4Z6Y93
+S1
+R0
+R13
+8../RTL_Code/apb_master_fsm.sv
+F../RTL_Code/apb_master_fsm.sv
+!i122 0
+L0 1 38
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_protocol
+R2
+R3
+!i10b 1
+!s100 9GJMURIWU;XMEn:a`m>mG1
+Ia1gehToRD:^lO^V2^QZlY0
+S1
+R0
+R13
+8../RTL_Code/apb_protocol.sv
+F../RTL_Code/apb_protocol.sv
+!i122 0
+L0 1 115
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_slave
+R2
+R3
+!i10b 1
+!s100 MfO3fRE>na:Wgg1;llVQE3
+IP2_m3=0NMDMGJ3iRJ4lKK2
+S1
+R0
+R13
+8../RTL_Code/apb_slave.sv
+F../RTL_Code/apb_slave.sv
+!i122 0
+L0 1 313
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_slave_byte_masking
+R2
+R3
+!i10b 1
+!s100 Yfc;[E9B0^j9FeDD2c@WQ0
+I9=GS<@[SlzM?<NZMMXfbV2
+S1
+R0
+R13
+8../RTL_Code/apb_slave_byte_masking.sv
+F../RTL_Code/apb_slave_byte_masking.sv
+!i122 0
+L0 1 25
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vapb_slave_ram
+R2
+R3
+!i10b 1
+!s100 72Pab>f<fzIH?C:hTn3`Y2
+IGNeRSd@JYIaI>H^mX;m]z2
+S1
+R0
+R13
+8../RTL_Code/apb_slave_ram.sv
+F../RTL_Code/apb_slave_ram.sv
+!i122 0
+L0 1 97
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vdecoder
+R2
+R3
+!i10b 1
+!s100 5BddZ5ABPSBhB9X1]7>U_0
+IBU;Mnz66JhVb?YD40IzLK1
+S1
+R0
+R13
+8../RTL_Code/decoder.sv
+F../RTL_Code/decoder.sv
+!i122 0
+L0 1 16
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vlow_level_detector
+R2
+R3
+!i10b 1
+!s100 WWT?i2CdaT<D<]dj6F6[l2
+ITHO9]O=SLWQVRk:;Y27jH0
+S1
+R0
+R4
+8../../ip/low_level_detector.sv
+F../../ip/low_level_detector.sv
+!i122 0
+Z15 L0 1 24
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vmux16_1
+R2
+R3
+!i10b 1
+!s100 ?<_SjB:e`XHi^@0]DDj]22
+IFTRJWU^?P>>H2_Fifa4oT1
+S1
+R0
+R4
+8../../ip/mux16_1.sv
+F../../ip/mux16_1.sv
+!i122 0
+L0 1 47
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vmux2_1
+R2
+R3
+!i10b 1
+!s100 34k8IaG@4Wl26D<kjLM=d1
+ITKZeRTe1LZzdenoOJcVDh2
+S1
+R0
+R4
+8../../ip/mux2_1.sv
+F../../ip/mux2_1.sv
+!i122 0
+Z16 L0 1 18
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vmux4_1
+R2
+R3
+!i10b 1
+!s100 Vi;gaa^YSDbYl0YM[iam_2
+I>C@j^T;eAXL;dgkc`C@ZK1
+S1
+R0
+R4
+8../../ip/mux4_1.sv
+F../../ip/mux4_1.sv
+!i122 0
+L0 1 23
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vmux8_1
+R2
+R3
+!i10b 1
+!s100 [^hbCgR:D]i1>m_c`U5570
+Ie<oBUzMVl7ZzRIzD>UU3f1
+S1
+R0
+R4
+8../../ip/mux8_1.sv
+F../../ip/mux8_1.sv
+!i122 0
+L0 1 31
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vmux_2_to_1
+R2
+R3
+!i10b 1
+!s100 [:KC1oJU[1V0O8U9P]z6L2
+I6[<MLh7P>@J?b3ZhWTE:13
+S1
+R0
+R13
+8../RTL_Code/mux_2_to_1.sv
+F../RTL_Code/mux_2_to_1.sv
+!i122 0
+R16
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vnegedge_detector
+R2
+R3
+!i10b 1
+!s100 l;f1B43boaIV?9]8]6<1f1
+Ig`lhUB6UdhBFP68SFF5B12
+S1
+R0
+R4
+8../../ip/negedge_detector.sv
+F../../ip/negedge_detector.sv
+!i122 0
+Z17 L0 1 37
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vparam_d_ff
+R2
+R3
+!i10b 1
+!s100 o;7RObT4D>JEL1E8H?l]m3
+IY<:9O:>@HEF`?d[g2;nbk3
+S1
+R0
+R4
+8../../ip/param_d_ff.sv
+F../../ip/param_d_ff.sv
+!i122 0
+L0 1 19
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vparam_d_ff_en
+R2
+R3
+!i10b 1
+!s100 FJ32R]<1oG[e>?FFmDFOX3
+IjGD9AL<3TnakKh^zWBc=f0
+S1
+R0
+R4
+8../../ip/param_d_ff_en.sv
+F../../ip/param_d_ff_en.sv
+!i122 0
+R15
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vposedge_detector
+R2
+R3
+!i10b 1
+!s100 o1d<=:Ym4BbMYh4gUizhb2
+I5]RF0kU^mj9LNCklBH3Ya2
+S1
+R0
+R4
+8../../ip/posedge_detector.sv
+F../../ip/posedge_detector.sv
+!i122 0
+R17
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vtestbench
+R2
+R14
+DXx4 work 9 apb_m_pkg 0 22 4A`RkK>ED`P5MiJBj@RbU1
+R3
+!i10b 1
+!s100 U[czQcd_Y2H`bdB@eQXCV3
+IS:S=M3L@Z1g@^?k8PUG3m2
+S1
+R0
+R13
+8../env/testbench.sv
+F../env/testbench.sv
+!i122 0
+L0 5 66
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vwait_state_shift_reg
+R2
+R3
+!i10b 1
+!s100 nVCZO=ECi0D:]eTXf>8ea2
+Ik4lH<^KM2`Je2CO=Zj4Z<3
+S1
+R0
+R13
+8../RTL_Code/wait_state_shift_reg.sv
+F../RTL_Code/wait_state_shift_reg.sv
+!i122 0
+L0 1 56
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1

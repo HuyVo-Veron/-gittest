@@ -1,0 +1,28 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 09:46:04 on Sep 11,2025
+vlog -sv "+cover=bcesft" "+acc" -f filelists.f 
+-- Compiling package apb_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Error: ** while parsing file included at ../apb_vip/apb_pkg.sv(4)
+** at ../apb_vip/apb_transaction.sv(12): (vlog-2163) Macro `uvm_object_utils_begin is undefined.
+** Error: (vlog-13069) ** while parsing file included at ../apb_vip/apb_pkg.sv(4)
+** at ../apb_vip/apb_transaction.sv(12): near "(": syntax error, unexpected '(', expecting function or task or "SystemVerilog keyword 'pure'".
+-- Compiling module testbench
+** Error: (vlog-13069) ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../apb_vip/apb_sequencer.sv(1): near "class": syntax error, unexpected class.
+** Error: ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../apb_vip/apb_transaction.sv(12): (vlog-13205) Syntax error found in the scope following 'a'. Is there a missing '::'?
+** Error: (vlog-13069) ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): near "uvm_scoreboard": syntax error, unexpected IDENTIFIER.
+** Error: ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): Error in class extension specification.
+** Error: (vlog-13069) ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): near "uvm_env": syntax error, unexpected IDENTIFIER.
+** Error: ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): Error in class extension specification.
+** Error: (vlog-13069) ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): near "uvm_test": syntax error, unexpected IDENTIFIER.
+** Error: ** while parsing file included at ../apb_vip/apb_pkg.sv(5)
+** at ../tb/apb_scoreboard.sv(1): Error in class extension specification.
+End time: 09:46:05 on Sep 11,2025, Elapsed time: 0:00:01
+Errors: 10, Warnings: 0

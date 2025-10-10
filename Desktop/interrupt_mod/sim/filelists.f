@@ -1,0 +1,13 @@
++incdir+../env
++incdir+../model/Environment
++incdir+../model/Master
++incdir+../model/Interrupt
++incdir+../model
++incdir+../seq
++incdir+../tests
+#+incdir+../../ip
+../env/interupt_pkg.sv
+../env/apb_m_pkg.sv
+../env/testbench.sv
+#../../ip/*.sv
+../RTL_Code/*.sv

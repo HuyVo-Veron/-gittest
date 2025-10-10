@@ -1,0 +1,548 @@
+m255
+K4
+z2
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/veron19/timer_git/11test/Micro-Computer/tb/Timer_IP/sim
+Yapb_if
+Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 !s110 1757304473
+!i10b 1
+!s100 lYdJQ2IKJBhTbJXKn8?f92
+I11G:QXJYb43T:SGjCNLj92
+S1
+R0
+w1757046840
+8../tb/apb_m_interface.sv
+F../tb/apb_m_interface.sv
+!i122 0
+L0 4 0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z5 !s108 1757304473.000000
+!s107 ../tb/dut_sl_interface.sv|../tb/apb_m_interface.sv|../tests/reg_byte_access.sv|../tests/reg_one_hot_bit.sv|../tests/reg_init_test.sv|../tests/reg_otf.sv|../tests/reg_w_r.sv|../tests/r_data_test.sv|../tests/w_data_test.sv|../tests/base_test.sv|../tests/test_pkg.sv|../environment/system_env.sv|../environment/scoreboard.sv|../environment/dut_vip/dut_agent.sv|../environment/apb_vip/apb_m_agent.sv|../environment/apb_vip/apb_m_sequencer.sv|../environment/apb_vip/apb_m_driver.sv|../environment/dut_vip/dut_monitor.sv|../environment/apb_vip/apb_m_monitor.sv|../seq/timer_wreset_sequence.sv|../seq/timer_rdata_sequence.sv|../seq/timer_wdata_sequence.sv|../seq/seq_pkg.sv|../environment/dut_vip/dut_transaction.sv|../environment/apb_vip/apb_transaction.sv|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../../../rtl/timer/timer_top.sv|../../../rtl/timer/timer_register.sv|../../../rtl/timer/tcnt_reg.sv|../../../rtl/timer/priority_encoder.sv|../../../rtl/timer/posedge_detector.sv|../../../rtl/timer/parity_check.sv|../../../rtl/timer/negedge_detector.sv|../../../rtl/timer/low_level_detector.sv|../../../rtl/timer/high_level_detector.sv|../../../rtl/timer/control_logic.sv|../../../rtl/timer/comp.sv|../../../rtl/timer/clock_select.sv|../../../rtl/timer/clk_sel_channel.sv|../../../rtl/timer/apb_slave.sv|../tb/testbench.sv|../tb/timer_pkg.sv|../tests/config_spec_pkg.sv|
+Z6 !s90 -sv|+cover=bcesft|+acc|-f|filelists.f|
+!i113 0
+Z7 !s102 +cover=bcesft
+Z8 o-sv +cover=bcesft +acc -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z9 !s92 -sv +cover=bcesft +acc +incdir+../tb +incdir+../environment/apb_vip +incdir+../environment/dut_vip +incdir+../environment +incdir+../seq +incdir+../tests -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 tCvgOpt 0
+vapb_slave
+R1
+R2
+!i10b 1
+!s100 _98^dN9X^JAgjOkF4]9m[0
+I5UYlSbBRFCFHVcEmZV?bn2
+S1
+R0
+Z11 w1757044444
+8../../../rtl/timer/apb_slave.sv
+F../../../rtl/timer/apb_slave.sv
+!i122 0
+L0 1 238
+R3
+R4
+r1
+!s85 0
+31
+R5
+Z12 !s107 ../tb/dut_sl_interface.sv|../tb/apb_m_interface.sv|../tests/reg_byte_access.sv|../tests/reg_one_hot_bit.sv|../tests/reg_init_test.sv|../tests/reg_otf.sv|../tests/reg_w_r.sv|../tests/r_data_test.sv|../tests/w_data_test.sv|../tests/base_test.sv|../tests/test_pkg.sv|../environment/system_env.sv|../environment/scoreboard.sv|../environment/dut_vip/dut_agent.sv|../environment/apb_vip/apb_m_agent.sv|../environment/apb_vip/apb_m_sequencer.sv|../environment/apb_vip/apb_m_driver.sv|../environment/dut_vip/dut_monitor.sv|../environment/apb_vip/apb_m_monitor.sv|../seq/timer_wreset_sequence.sv|../seq/timer_rdata_sequence.sv|../seq/timer_wdata_sequence.sv|../seq/seq_pkg.sv|../environment/dut_vip/dut_transaction.sv|../environment/apb_vip/apb_transaction.sv|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../../../rtl/timer/timer_top.sv|../../../rtl/timer/timer_register.sv|../../../rtl/timer/tcnt_reg.sv|../../../rtl/timer/priority_encoder.sv|../../../rtl/timer/posedge_detector.sv|../../../rtl/timer/parity_check.sv|../../../rtl/timer/negedge_detector.sv|../../../rtl/timer/low_level_detector.sv|../../../rtl/timer/high_level_detector.sv|../../../rtl/timer/control_logic.sv|../../../rtl/timer/comp.sv|../../../rtl/timer/clock_select.sv|../../../rtl/timer/clk_sel_channel.sv|../../../rtl/timer/apb_slave.sv|../tb/testbench.sv|../tb/timer_pkg.sv|../tests/config_spec_pkg.sv|
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vclk_sel_channel
+R1
+R2
+!i10b 1
+!s100 ?]hSXR<j=Y@:E`lKOU@UR1
+IhN1RGc7P@WAPnLEW5WJ;63
+S1
+R0
+R11
+8../../../rtl/timer/clk_sel_channel.sv
+F../../../rtl/timer/clk_sel_channel.sv
+!i122 0
+L0 1 111
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vclock_select
+R1
+R2
+!i10b 1
+!s100 jm4=lWF]97`cY;d5_W>1`2
+IHGjl100NhWXRGknK@z@zX0
+S1
+R0
+R11
+8../../../rtl/timer/clock_select.sv
+F../../../rtl/timer/clock_select.sv
+!i122 0
+L0 1 74
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vcomp
+R1
+R2
+!i10b 1
+!s100 HPIzK?gmULD1SPAl=_=]a2
+I8>GU0HI;XzS5mdi0M@F1b2
+S1
+R0
+R11
+8../../../rtl/timer/comp.sv
+F../../../rtl/timer/comp.sv
+!i122 0
+Z13 L0 1 22
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+Xconfig_spec_pkg
+R1
+R2
+!i10b 1
+!s100 GAE7AJ:;j^a41nF`iTNjJ0
+IXJa0k30_TPeXPQ9N2IJ9=1
+S1
+R0
+w1757047009
+8../tests/config_spec_pkg.sv
+F../tests/config_spec_pkg.sv
+!i122 0
+Z14 L0 1 0
+VXJa0k30_TPeXPQ9N2IJ9=1
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vcontrol_logic
+R1
+R2
+!i10b 1
+!s100 =GGgiIS7hGC3IRajGBLB[0
+I]LWBQU3KHj7?]Ugc8D2g`1
+S1
+R0
+R11
+8../../../rtl/timer/control_logic.sv
+F../../../rtl/timer/control_logic.sv
+!i122 0
+L0 1 429
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+Ydut_if
+R1
+R2
+!i10b 1
+!s100 Xd9_@jPYf2e:k]?i=I^b20
+IDGHmVHD6kdN`m6Vz5Dmf;1
+S1
+R0
+R11
+8../tb/dut_sl_interface.sv
+F../tb/dut_sl_interface.sv
+!i122 0
+R14
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vhigh_level_detector
+R1
+R2
+!i10b 1
+!s100 DPE4`cV^TLQJeHZ]52fZU0
+IHeog0dd_dUJ;cB^G26V4K0
+S1
+R0
+R11
+8../../../rtl/timer/high_level_detector.sv
+F../../../rtl/timer/high_level_detector.sv
+!i122 0
+R13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vlow_level_detector
+R1
+R2
+!i10b 1
+!s100 1JDKgm33:f:?YfEl?2N6m0
+IkmBRm90B@NEbJiI]6FD3>3
+S1
+R0
+R11
+8../../../rtl/timer/low_level_detector.sv
+F../../../rtl/timer/low_level_detector.sv
+!i122 0
+R13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vnegedge_detector
+R1
+R2
+!i10b 1
+!s100 Lk1NOSEh_b2Wg5JOn?mDY1
+I>L[M72m3gRF2FZ_7P9Y>M3
+S1
+R0
+R11
+8../../../rtl/timer/negedge_detector.sv
+F../../../rtl/timer/negedge_detector.sv
+!i122 0
+Z15 L0 1 43
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vparity_check_ODD
+R1
+R2
+!i10b 1
+!s100 4DSYRjPPWGdMX:4_=E7?M1
+I^mc3fjE83l78WmJb9EZka3
+S1
+R0
+R11
+8../../../rtl/timer/parity_check.sv
+F../../../rtl/timer/parity_check.sv
+!i122 0
+L0 1 37
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+nparity_check_@o@d@d
+vposedge_detector
+R1
+R2
+!i10b 1
+!s100 Fl]<T@FJllThR5BD@Im@;0
+InjP[z75BWU8E51Ec=<;8f1
+S1
+R0
+R11
+8../../../rtl/timer/posedge_detector.sv
+F../../../rtl/timer/posedge_detector.sv
+!i122 0
+R15
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vpriority_encoder
+R1
+R2
+!i10b 1
+!s100 L>2^noREoP^nBC3U8HnXA2
+I@aBVG2>S`f9V7Cz;JN0H^3
+S1
+R0
+R11
+8../../../rtl/timer/priority_encoder.sv
+F../../../rtl/timer/priority_encoder.sv
+!i122 0
+L0 1 13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vtcnt_reg
+R1
+R2
+!i10b 1
+!s100 h<?gNR>g0S?P:X?7j=]4h1
+I;KMX7f99eXC@aDW8L=g6m2
+S1
+R0
+R11
+8../../../rtl/timer/tcnt_reg.sv
+F../../../rtl/timer/tcnt_reg.sv
+!i122 0
+L0 1 63
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vtestbench
+R1
+Z16 DXx4 work 15 config_spec_pkg 0 22 XJa0k30_TPeXPQ9N2IJ9=1
+Z17 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+DXx4 work 9 timer_pkg 0 22 5mNOV5[cdWKPR4CO]_9Ed1
+R2
+!i10b 1
+!s100 CLe4jlj;RBkcL^YP<o=eS0
+IgMT=9VX[R]CQJRHl03nbV1
+S1
+R0
+w1757046259
+8../tb/testbench.sv
+F../tb/testbench.sv
+!i122 0
+L0 6 188
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+Xtimer_pkg
+!s115 dut_if
+!s115 apb_if
+R1
+R17
+R16
+R2
+!i10b 1
+!s100 [G@lSDFc9a_l<lg6DIHz61
+I5mNOV5[cdWKPR4CO]_9Ed1
+S1
+R0
+w1757047975
+8../tb/timer_pkg.sv
+F../tb/timer_pkg.sv
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+F/home/shared_folder/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../environment/apb_vip/apb_transaction.sv
+F../environment/dut_vip/dut_transaction.sv
+F../seq/seq_pkg.sv
+F../seq/timer_wdata_sequence.sv
+F../seq/timer_rdata_sequence.sv
+F../seq/timer_wreset_sequence.sv
+F../environment/apb_vip/apb_m_monitor.sv
+F../environment/dut_vip/dut_monitor.sv
+F../environment/apb_vip/apb_m_driver.sv
+F../environment/apb_vip/apb_m_sequencer.sv
+F../environment/apb_vip/apb_m_agent.sv
+F../environment/dut_vip/dut_agent.sv
+F../environment/scoreboard.sv
+F../environment/system_env.sv
+F../tests/test_pkg.sv
+F../tests/base_test.sv
+F../tests/w_data_test.sv
+F../tests/r_data_test.sv
+F../tests/reg_w_r.sv
+F../tests/reg_otf.sv
+F../tests/reg_init_test.sv
+F../tests/reg_one_hot_bit.sv
+F../tests/reg_byte_access.sv
+!i122 0
+L0 2 0
+V5mNOV5[cdWKPR4CO]_9Ed1
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vtimer_register
+R1
+R2
+!i10b 1
+!s100 9]J4z8Ojid1h;6hzbA2f=1
+I50bSbA08hG0>;oVXOfK?o2
+S1
+R0
+R11
+8../../../rtl/timer/timer_register.sv
+F../../../rtl/timer/timer_register.sv
+!i122 0
+L0 16 304
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10
+vtimer_top
+R1
+R2
+!i10b 1
+!s100 QRKZg2Mmg]GN6^9IBL6Bi2
+I2a3lALYN5MhKEe`J^=1:51
+S1
+R0
+R11
+8../../../rtl/timer/timer_top.sv
+F../../../rtl/timer/timer_top.sv
+!i122 0
+L0 17 300
+R3
+R4
+r1
+!s85 0
+31
+R5
+R12
+R6
+!i113 0
+R7
+R8
+R9
+R10

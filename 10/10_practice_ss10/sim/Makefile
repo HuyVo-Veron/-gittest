@@ -1,66 +1,123 @@
-## -------------------------------------------------------------
-# This file created by Huy Nguyen
-# Updated date: 01/09/2024
-# Example run string: make TESTNAME={name_of_testcase} {optional}
-#		     make run TESTNAME=apb_base_test 
-## -------------------------------------------------------------
-#
-TB_NAME   ?=testbench  
-TESTNAME  ?=apb_base_test
-VERBOSITY ?=UVM_HIGH
-RUNARG    ?=
-SEED      ?=1
+########################################################
+#                                                      #
+#        Makefile for UVM Simulation and Coverage      #
+#        Author: Tien Nhatt Nguyen                     #
+#                                                      #
+########################################################
 
-ifeq ($(strip $(SEED)),random)
-  SEED = $(shell /bin/date +%s)
-endif
+# ---------------------
+# Configurable Variables
+# ---------------------
+TESTNAME    ?= w_data_test
+TESTNAME_RTL    ?= reg_w_r
+TOP         ?= testbench
+RADIX       = hex
+EXCLUDE_TCL = exclude_coverage.tcl
 
-##==============================================================
-VLOG =  vlog \
-        -timescale "1ns/1ps" \
-        +define+UVM_NO_DPI \
-        -mfcu \
-        -suppress 2181 \
-        +acc=rmb \
-        +incdir+$(UVM_HOME)/src \
-        $(UVM_HOME)/src/uvm.sv
-		
-VSIM =  vsim \
-        -sv_seed ${SEED} \
-        -voptargs=+acc \
-        -novopt \
-        -assertdebug \
-        -c ${TB_NAME}\
-        -do "log -r /*;run -all;" \
-        -l $(TESTNAME)_$(SEED).log	
-##==============================================================
+# ---------------------
+# Directories
+# ---------------------
+LOG_DIR     = log
+WAVE_DIR    = waveform
+DB_DIR      = db
+COV_DIR     = coverage
 
-all: build run
-build: 	vlib
-	$(VLOG)  -f compile.f \
-  	+define+UVM_OBJECT_MUST_HAVE_CONSTRUCTOR 
-		
-run:
-	$(VSIM) +UVM_TESTNAME=$(TESTNAME) \
-          +UVM_VERBOSITY=$(VERBOSITY) \
-	        ${RUNARG} 
-	mv ${TESTNAME}_$(SEED).log ./log
-	ln -sf ./log/${TESTNAME}_$(SEED).log run.log
+# ---------------------
+# Default Target
+# ---------------------
+fb: clean build 
+all: clean build run
+all_rtl: clean build run_rtl
 
-vlib:
-	mkdir -p log
+# ---------------------
+# Compile Design and Testbench
+# ---------------------
+build:
+	@echo "[BUILD] Compiling design and testbench..."
 	vlib work
 	vmap work work
+	vlog -sv +cover=bcesft +acc -f filelists.f | tee compile.log
 
+# ---------------------
+# Run UVM Simulation without coverage
+# ---------------------
+run:
+	@echo "[SIM] Running UVM test: $(TESTNAME)"
+	mkdir -p $(LOG_DIR) $(WAVE_DIR)
+	vsim -c -voptargs=+acc -assertdebug -debugDB -l $(TESTNAME).log $(TOP) \
+	     -wlf $(WAVE_DIR)/$(TESTNAME).wlf \
+	     -do "log -r /*; run -all; quit" \
+	     +UVM_TESTNAME=$(TESTNAME)
+
+run_rtl:
+	@echo "[SIM] Running UVM test: $(TESTNAME_RTL)"
+	mkdir -p $(LOG_DIR) $(WAVE_DIR)
+	vsim -c -voptargs=+acc -assertdebug -debugDB -l $(TESTNAME_RTL).log $(TOP) \
+	     -wlf $(WAVE_DIR)/$(TESTNAME_RTL).wlf \
+	     -do "log -r /*; run -all; quit" \
+	     +UVM_TESTNAME=$(TESTNAME_RTL)
+
+
+
+
+
+# ---------------------
+# Run UVM Simulation with Coverage
+# ---------------------
+run_cov:
+	@echo "[SIM+COV] Running UVM test with coverage: $(TESTNAME)"
+	mkdir -p $(LOG_DIR) $(WAVE_DIR) $(DB_DIR)
+	vsim -coverage -c -voptargs="+cover=bcesft" -assertdebug -l $(LOG_DIR)/$(TESTNAME).log $(TOP) \
+	     -wlf $(WAVE_DIR)/$(TESTNAME).wlf \
+	     -do "if {[file exists $(EXCLUDE_TCL)]} {do $(EXCLUDE_TCL)}; coverage save -onexit ./$(DB_DIR)/$(TESTNAME).ucdb; log -r /*; run -all; quit" \
+	     +UVM_TESTNAME=$(TESTNAME)
+
+# ---------------------
+# Generate Merged Coverage Reports
+# ---------------------
+gen_cov:
+	@echo "[COV] Generating merged coverage reports..."
+	mkdir -p $(COV_DIR)
+	vcover merge $(DB_DIR)/merged.ucdb $(DB_DIR)/*.ucdb
+	vcover report $(DB_DIR)/merged.ucdb -output $(COV_DIR)/summary_report.txt
+	vcover report -details -code bcesft -annotate -all -codeAll \
+	              $(DB_DIR)/merged.ucdb -output $(COV_DIR)/detail_report.txt
+
+# ---------------------
+# Open Waveform Viewer
+# ---------------------
 wave:
-	vsim -i -view vsim.wlf -do "add wave vsim:/$(TB_NAME)/*;" &
+	@if [ ! -f $(WAVE_DIR)/$(TESTNAME).wlf ]; then \
+		echo "[WAVE] Waveform not found. Run 'make run TESTNAME=$(TESTNAME)' first."; \
+	else \
+		echo "[WAVE] Opening waveform viewer for test: $(TESTNAME)"; \
+		vsim -i -view $(WAVE_DIR)/$(TESTNAME).wlf \
+		     -do "if {[string match /* $(TOP)]} {add wave -r /$(TOP)/dut/*;} else {add wave -r /$(TOP);}; radix -$(RADIX)" & \
+	fi
 
-clean: 
-	rm -rf work
-	rm -rf log
-	rm -rf *.ini
-	rm -rf *.log
-	rm -rf *.trace
-	rm -rf *.wlf
-	rm -rf transcript
-	rm -rf *.ucdb
+
+
+
+wave_rtl:
+	@if [ ! -f $(WAVE_DIR)/$(TESTNAME_RTL).wlf ]; then \
+		echo "[WAVE] Waveform not found. Run 'make run TESTNAME=$(TESTNAME_RTL)' first."; \
+	else \
+		echo "[WAVE] Opening waveform viewer for test: $(TESTNAME_RTL)"; \
+		vsim -i -view $(WAVE_DIR)/$(TESTNAME_RTL).wlf \
+		     -do "if {[string match /* $(TOP)]} {add wave -r /$(TOP)/dut/*;} else {add wave -r /$(TOP);}; radix -$(RADIX)" & \
+	fi
+
+
+
+
+
+
+# ---------------------
+# Clean all generated files
+# ---------------------
+clean:
+	@echo "[CLEAN] Cleaning all generated files..."
+	rm -rf *.ini work transcript *.dbg *.wlf *.log\
+	       $(LOG_DIR) $(WAVE_DIR) $(DB_DIR) $(COV_DIR)
+
+.PHONY: all build run run_cov gen_cov wave clean
